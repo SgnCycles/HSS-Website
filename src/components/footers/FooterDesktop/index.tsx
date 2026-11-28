@@ -27,33 +27,6 @@ const FooterDesktop = () => {
       </Link>
       <div className="bg-blue-900 flex justify-between pt-25 px-10 pb-10 gap-5">
         <div className="w-[25%]"></div>
-        {/*
-        <section
-          aria-labelledby="footer-location"
-          className="flex flex-col w-[25%] justify-between"
-        >
-          <h2
-            id="footer-location"
-            className="font-heading text-yellow-500 font-bold text-[26px]"
-          >
-            {t("our_premises")}
-          </h2>
-          <address className="not-italic">
-            <ul>
-              <FooterLocation
-                title={t("ruffen_title")}
-                address={t("ruffen_address")}
-                googleMapslink={`https://www.google.com/maps/place/59°21'47.8"N+17°49'19.8"E/@59.3632844,17.819599,439m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d59.3632844!4d17.8221739?entry=tts&g_ep=EgoyMDI2MDUwNi4wIPu8ASoASAFQAw%3D%3D&skid=bcbe2d02-4dc2-4735-bc14-6a5e74833589`}
-              />
-              <FooterLocation
-                title={t("myset_title")}
-                address={t("myset_address")}
-                googleMapslink="https://maps.app.goo.gl/McVsJCFb1JEePGu96"
-              />
-            </ul>
-          </address>
-        </section>
-*/}
         <section
           aria-labelledby="footer-about"
           className="flex flex-col text-center px-4 justify-between w-[60%] items-center"
@@ -141,7 +114,7 @@ const FooterDesktop = () => {
             <Link
               target="_blank"
               aria-label="postkodlotteriets hemsida"
-              href="https://www.postkodlotteriet.se/"
+              href="https://www.postkodlotteriet.se/valgorenhet/organisationer/scouterna"
             >
               <Image
                 src="/images/Logo/postkodlotteriet_logo.svg"

@@ -3,7 +3,7 @@
     "metaTitle": "Vad gör vi i HSS",
     "metaDescription": "Scouterna ger barn och unga äventyr, gemenskap och personlig utveckling i en inkluderande verksamhet byggd på mångfald, respekt och allas lika värde.",
     "titleKey": "Vad gör vi i scouterna?",
-    "subTitleKey": "Sjöscout sedan 1959",
+    "subTitleKey": "Sjöscouter sedan 1959",
     "pageTitle": "Välkommen till HSS",
     "pageTitle2": "och äventyret",
     "infoKey": "Scouterna ger barn och unga möjlighet att uppleva äventyr tillsammans, utvecklas som individer och lära av varandras olikheter. Vår verksamhet bygger på gemenskap, mångfald och att alla ska kunna vara med utifrån sina förutsättningar.",
@@ -14,7 +14,7 @@
   "activityCards": {
     "sailing": {
       "title": "Segling & båtliv",
-      "info": "Vi lär ut segling, rodd, navigation och säkerhet på vattnet i en trygg och rolig miljö."
+      "info": "Vi lär ut segling, navigation och säkerhet på vattnet i en trygg och rolig miljö."
     },
     "camping": {
       "title": "Läger & friluftsliv",
@@ -22,7 +22,7 @@
     },
     "skills": {
       "title": "Praktiska skills",
-      "info": "Vi lär ut karta, kompass, knutar och konstruktion. Praktiska färdigheter som håller hela livet."
+      "info": "Vi lär ut karta, kompass, knopar och konstruktion. Praktiska färdigheter som håller hela livet."
     },
     "community": {
       "title": "Gemenskap",

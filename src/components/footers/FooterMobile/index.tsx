@@ -69,7 +69,7 @@ const FooterMobile = () => {
             <Link
               target="_blank"
               aria-label="postkodlotteriet hemsida"
-              href="https://www.postkodlotteriet.se/"
+              href="https://www.postkodlotteriet.se/valgorenhet/organisationer/scouterna"
             >
               <Image
                 className="w-full h-auto"
