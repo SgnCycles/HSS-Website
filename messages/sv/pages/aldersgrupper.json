@@ -54,19 +54,19 @@
         "meetings": "Träffas på torsdagar"
       },
 
-      "utmanare": {
-        "title": "Utmanare",
+      "utmanarne": {
+        "title": "Utmanarne",
         "ageGroup": "Utmanarscouter",
         "ageRange": "15-19 år",
         "subtitle": "Seglar självständigt, tar egna beslut och utvecklas till ledare.",
-        "info": "För utmanare, som brukar gå i årskurs 9 och på gymnasiet, är vänner och gemenskap viktigt. I Scouterna ställs utmanarna inför större uppgifter i ett allt tydligare internationellt sammanhang. Scouterna provar på vuxenrollen och alla får utrymme att testa och hitta sina roller. Som utmanarscout får man ta ett stort ansvar samtidigt som det är okej att vara barnslig eller bara vara. Utmanarscouter styr själva vad de vill göra. För att få saker att hända är det bra att driva det som projekt. Ett projekt kan vara allt från att åka iväg på fjällvandring till att lära sig dansa salsa. Det finns dessutom tio utmaningar, med tillhörande märken, som är som projekt med vissa teman.",
-        "info_block_one": "För utmanare, som brukar gå i årskurs 9 och på gymnasiet, är vänner och gemenskap viktigt.",
+        "info": "För utmanarne, som brukar gå i årskurs 9 och på gymnasiet, är vänner och gemenskap viktigt. I Scouterna ställs utmanarna inför större uppgifter i ett allt tydligare internationellt sammanhang. Scouterna provar på vuxenrollen och alla får utrymme att testa och hitta sina roller. Som utmanarscout får man ta ett stort ansvar samtidigt som det är okej att vara barnslig eller bara vara. Utmanarscouter styr själva vad de vill göra. För att få saker att hända är det bra att driva det som projekt. Ett projekt kan vara allt från att åka iväg på fjällvandring till att lära sig dansa salsa. Det finns dessutom tio utmaningar, med tillhörande märken, som är som projekt med vissa teman.",
+        "info_block_one": "För utmanarne, som brukar gå i årskurs 9 och på gymnasiet, är vänner och gemenskap viktigt.",
         "info_block_two": "I Scouterna ställs utmanarna inför större uppgifter i ett allt tydligare internationellt sammanhang. Scouterna provar på vuxenrollen och alla får utrymme att testa och hitta sina roller.",
         "info_block_three": "Utmanarscouter styr själva vad de vill göra. För att få saker att hända är det bra att driva det som projekt.",
         "info_block_four": "Ett projekt kan vara allt från att åka iväg på fjällvandring till att lära sig dansa salsa. Det finns dessutom tio utmaningar, med tillhörande märken, som är som projekt med vissa teman.",
         "info_block_five": "",
         "info_block_six": "",
-        "meetings": "Träffas på tisdagar eller onsdagar"
+        "meetings": "Träffas på onsdagar"
       },
 
       "familjescouter": {
